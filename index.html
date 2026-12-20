@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Регистрация клиента</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container-box">
+        <h2>Регистрация клиента</h2>
+        <form class="signup-form">
+            <div class="mb-3">
+                <label for="user_login">Логин</label>
+                <input type="text" id="user_login" pattern="[a-zA-Z0-9]+" minlength="6" placeholder="Логин" required data-testid="user-login">
+            </div>
+            <div class="mb-3">
+                <label for="user_pass">Пароль</label>
+                <input type="password" id="user_pass" minlength="6" placeholder="Пароль" required data-testid="user-password">
+            </div>
+            <div class="mb-3">
+                <label for="user_name">ФИО</label>
+                <input type="text" id="user_name" pattern="[а-яА-ЯёЁ\s]+" placeholder="Иванов Иван Иванович" required data-testid="user-fullname">
+            </div>
+            <div class="mb-3">
+                <label for="user_tel">Телефон</label>
+                <input type="text" id="user_tel" pattern="8\([0-9]{3}\)[0-9]{3}-[0-9]{2}-[0-9]{2}" placeholder="8(999)123-45-67" required data-testid="user-phone">
+            </div>
+            <div class="mb-3">
+                <label for="user_mail">Почта</label>
+                <input type="email" id="user_mail" placeholder="example@mail.ru" required data-testid="user-email">
+            </div>
+            <button type="submit" data-testid="submit-reg">Зарегистрироваться</button>
+            <div class="form-footer">
+                Есть аккаунт? <a href="login.html">Войти</a>
+            </div>
+        </form>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

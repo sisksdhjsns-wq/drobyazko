@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Вход в систему</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container-box">
+        <h2>Вход в аккаунт</h2>
+        <form class="signin-form">
+            <div class="mb-3">
+                <label for="auth_login">Логин</label>
+                <input type="text" id="auth_login" pattern="[a-zA-Z0-9]+" minlength="6" placeholder="Введите логин" required data-testid="auth-login">
+            </div>
+            <div class="mb-3">
+                <label for="auth_pass">Пароль</label>
+                <input type="password" id="auth_pass" minlength="6" placeholder="Введите пароль" required data-testid="auth-password">
+            </div>
+            <button type="submit" data-testid="submit-auth">Войти</button>
+            <div class="form-footer">
+                Нет аккаунта? <a href="index.html">Регистрация</a>
+            </div>
+        </form>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
